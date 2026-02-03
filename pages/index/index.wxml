@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="header">
+    <view>
+      <text class="label">剩余时间</text>
+      <text class="value">{{timeLeft}} s</text>
+    </view>
+    <view>
+      <text class="label">历史最高</text>
+      <text class="value">{{bestScore}} 分</text>
+    </view>
+  </view>
+
+  <view class="score-board">
+    <text class="score">{{score}}</text>
+    <text class="score-label">当前得分</text>
+  </view>
+
+  <view class="tap-area" bindtap="handleTap">
+    <text class="tap-title">快速点击！</text>
+    <text class="tap-hint">30 秒内点击越多越好</text>
+  </view>
+
+  <view class="actions">
+    <button class="primary" type="primary" bindtap="startGame">
+      {{isRunning ? '游戏进行中' : '开始挑战'}}
+    </button>
+    <button class="ghost" bindtap="resetBestScore">清空最高分</button>
+  </view>
+</view>

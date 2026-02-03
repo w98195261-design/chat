@@ -1,0 +1,11 @@
+{
+  "description": "A tap challenge mini game",
+  "setting": {
+    "urlCheck": false
+  },
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "projectname": "tap-challenge",
+  "appid": "touristappid",
+  "libVersion": "3.4.3"
+}

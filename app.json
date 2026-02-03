@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarTitleText": "极速点点",
+    "navigationBarBackgroundColor": "#3b82f6",
+    "navigationBarTextStyle": "white"
+  }
+}
